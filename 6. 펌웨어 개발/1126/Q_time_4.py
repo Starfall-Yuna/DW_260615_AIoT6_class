@@ -15,6 +15,7 @@ oled = SSD1306_I2C(128, 64, i2c)
 
 # 와이파이 연결
 def wifi_connect():
+    # 기기가 공유기에 접속할 수 있게끔 설정
     wlan = network.WLAN(network.STA_IF)
     wlan.active(True)
 
