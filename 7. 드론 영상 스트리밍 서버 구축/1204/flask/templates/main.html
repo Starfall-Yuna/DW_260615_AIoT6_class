@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SMART CAMERA</title>
+
+    <style>
+        /* 웹 페이지 전체 설정 */
+        body {
+            background-color: #eef2f7;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* 전체 내용을 감싸는 영역 */
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #cccccc;
+        }
+
+        /* 제목 설정 */
+        h1 {
+            color: #25364a;
+        }
+
+        h2 {
+            color: #64748b;
+            font-size: 18px;
+        }
+
+        /* 카메라 영상 출력 영역 */
+        .camera {
+            width: 100%;
+            height: 300px;
+            background-color: #172230;
+            color: white;
+            border-radius: 10px;
+            margin: 20px 0;
+
+            /* 가운데 정렬 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 버튼 공통 설정 */
+        button {
+            padding: 12px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* 카메라 시작 버튼 */
+        .start {
+            background-color: #2563eb;
+        }
+
+        /* 카메라 중지 버튼 */
+        .stop {
+            background-color: #dc2626;
+        }
+
+        /* 마우스를 버튼 위에 올렸을 때 */
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ESP32-CAM</h1>
+        <h2>스마트 카메라 시스템</h2>
+
+        <!-- 카메라 영상 출력 영역 -->
+        <div class="camera">
+            Camera Standby
+        </div>
+
+        <button class="start">카메라 시작</button>
+        <button class="stop">카메라 중지</button>
+
+    </div>
+
+</body>
+</html>
